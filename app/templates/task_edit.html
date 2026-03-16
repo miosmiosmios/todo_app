@@ -1,0 +1,15 @@
+﻿<!-- Seite zum Bearbeiten eines Tasks. -->
+{% extends "base.html" %}
+
+{% block content %}
+  <h1>Task bearbeiten</h1>
+  <form method="post" class="form">
+    <label>Titel
+      <input type="text" name="title" value="{{ task.title }}" required>
+    </label>
+    <button type="submit">Speichern</button>
+    <a href="{{ url_for('task.tasks') }}" class="button-link">Abbrechen</a>
+  </form>
+{% endblock %}
+
+

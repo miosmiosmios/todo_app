@@ -1,0 +1,157 @@
+﻿/* Minimal, clean styling for layout and readability. */
+
+:root {
+  --bg: #f7f7f2;
+  --text: #1e1e1e;
+  --accent: #2f5d62;
+  --warning: #c97b2b;
+  --danger: #a33f3f;
+  --card: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Georgia", serif;
+  background: var(--bg);
+  color: var(--text);
+  margin: 0;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px 24px;
+  background: var(--card);
+  border-bottom: 1px solid #ddd;
+}
+
+.nav a {
+  margin-left: 12px;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.container {
+  max-width: 760px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.form,
+.form-inline {
+  display: grid;
+  gap: 12px;
+  background: var(--card);
+  padding: 16px;
+  border: 1px solid #ddd;
+}
+
+.form-inline {
+  grid-template-columns: 1fr auto;
+  align-items: center;
+}
+
+.auth-form .form-row {
+  display: grid;
+  grid-template-columns: 110px 180px;
+  align-items: center;
+  gap: 12px;
+  justify-content: start;
+}
+
+.auth-form label {
+  margin: 0;
+}
+
+.auth-form input {
+  width: 180px;
+}
+
+input {
+  padding: 8px;
+  border: 1px solid #bbb;
+}
+
+button,
+.button-link {
+  padding: 0 12px;
+  border: none;
+  background: var(--accent);
+  color: white;
+  cursor: pointer;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  line-height: 1.2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 32px;
+  box-sizing: border-box;
+}
+
+button.danger {
+  background: var(--danger);
+}
+
+.button-link.warning {
+  background: var(--warning);
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 16px;
+}
+
+.task-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--card);
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  margin-bottom: 8px;
+}
+
+.task-list li.done span {
+  text-decoration: line-through;
+  color: #666;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.flash-container {
+  margin-bottom: 16px;
+}
+
+.flash {
+  padding: 10px;
+  border: 1px solid #ddd;
+  background: #fff;
+}
+
+.flash.error {
+  border-color: var(--danger);
+}
+
+.flash.success {
+  border-color: var(--accent);
+}
+
+.token-box {
+  background: var(--card);
+  padding: 12px;
+  border: 1px dashed #bbb;
+  margin-bottom: 12px;
+}
+
+.mono {
+  font-family: "Courier New", monospace;
+}

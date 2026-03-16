@@ -1,0 +1,18 @@
+﻿<!-- Login-Seite. -->
+{% extends "base.html" %}
+
+{% block content %}
+  <h1>Login</h1>
+  <form method="post" class="form auth-form">
+    <div class="form-row">
+      <label for="username">Username</label>
+      <input id="username" type="text" name="username" required>
+    </div>
+    <div class="form-row">
+      <label for="password">Passwort</label>
+      <input id="password" type="password" name="password" required>
+    </div>
+    <button type="submit">Login</button>
+  </form>
+{% endblock %}
+

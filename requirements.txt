@@ -1,0 +1,7 @@
+﻿# Python dependencies for the project.
+Flask>=2.2
+Flask-SQLAlchemy>=3.0
+Flask-Login>=0.6
+PyMySQL>=1.0
+python-dotenv>=1.0
+cryptography>=41.0

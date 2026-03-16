@@ -1,0 +1,19 @@
+﻿<!-- Registrierungsseite. -->
+{% extends "base.html" %}
+
+{% block content %}
+  <h1>Registrierung</h1>
+  <form method="post" class="form">
+    <label>Username
+      <input type="text" name="username" required>
+    </label>
+    <label>E-Mail
+      <input type="email" name="email" required>
+    </label>
+    <label>Passwort
+      <input type="password" name="password" required>
+    </label>
+    <button type="submit">Registrieren</button>
+  </form>
+{% endblock %}
+
