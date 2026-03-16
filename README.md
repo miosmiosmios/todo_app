@@ -1,4 +1,7 @@
-﻿# Todo Web Application (Flask)
+Praxisarbeit DBWE – Todo Web Application – Michael Oswald
+ 
+ 
+ # Todo Web Application
 
 Diese Anwendung ist eine einfache Webapplikation zur Verwaltung persönlicher Aufgaben (To-Do Liste).
 Das Projekt wurde im Rahmen der **Praxisarbeit DBWE** entwickelt.
